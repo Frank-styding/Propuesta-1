@@ -1,0 +1,32 @@
+{
+  "videoSegments": [
+    {
+      "id": 1,
+      "startTime": 0,
+      "endTime": 10,
+      "question": "¿Qué se explicó en esta primera parte del tutorial?",
+      "correctAnswer": "correcto"
+    },
+    {
+      "id": 2,
+      "startTime": 10,
+      "endTime": 20,
+      "question": "¿Comprendiste los pasos mostrados en esta sección?",
+      "correctAnswer": "correcto"
+    },
+    {
+      "id": 3,
+      "startTime": 20,
+      "endTime": 30,
+      "question": "¿Pudiste seguir las instrucciones de esta parte?",
+      "correctAnswer": "correcto"
+    },
+    {
+      "id": 4,
+      "startTime": 30,
+      "endTime": 40,
+      "question": "¿Está clara la información presentada?",
+      "correctAnswer": "correcto"
+    }
+  ]
+}
